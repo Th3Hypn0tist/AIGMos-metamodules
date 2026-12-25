@@ -4,7 +4,7 @@
   "source": {
     "repository": "Th3Hypn0tist/AIGMos-1.9",
     "branch": "coderunner",
-    "commit": "8ecc4e1448e02fc4e0e752ddf35be520d9aec0d4"
+    "commit": "c9534c147607fb7ddbede067984aafdcff63e3ab"
   },
   "scope": {
     "packages": [
@@ -17,18 +17,66 @@
       "symbolic_memory",
       "tool_editor"
     ],
-    "selection": "all tracked MetaModule package files plus selected Studio/Coder System Library definition originals",
+    "selection": "all complete tracked MetaModule package directories plus matching selected System Library provisioning/bootstrap definitions",
     "runtime_dependency": false,
     "restore": "explicit operator only"
   },
   "files": [
     {
       "path": "library/metamodules/coder/README.md",
-      "git_blob_sha": "4a0f660c7c2e9456daa6c426b13caf43d71ffa18"
+      "git_blob_sha": "78276b84b4857c46e25692efecc34e0418c7af00"
     },
     {
       "path": "library/metamodules/coder/install.json",
       "git_blob_sha": "b422f5cfc1de6be2596ccf3db08e735870cc2f52"
+    },
+    {
+      "path": "library/metamodules/coder/prompts/coder_prompt.json",
+      "git_blob_sha": "5b79386e45ec1ddc512bb6c8a97a965aaaa4be18"
+    },
+    {
+      "path": "library/metamodules/coder/prompts/coder_routine.json",
+      "git_blob_sha": "1f3dd8ec578d26e6f7f9e22bdb64ee902faa8f40"
+    },
+    {
+      "path": "library/metamodules/coder/roles/coderunner_architect.role",
+      "git_blob_sha": "a60c18d706aacaeee3a9bb1878c0440c9b7737e9"
+    },
+    {
+      "path": "library/metamodules/coder/roles/coderunner_editor.role",
+      "git_blob_sha": "9573a6d58efbe90a0d79ccae069467c2de3e1e78"
+    },
+    {
+      "path": "library/metamodules/coder/roles/coderunner_implementation.role",
+      "git_blob_sha": "00affd4a108491b68a4a0d2ae99809ded7ad2eef"
+    },
+    {
+      "path": "library/metamodules/coder/roles/coderunner_plan.role",
+      "git_blob_sha": "a7c258b0d89be2c295c76b027d10e479e3db0f3d"
+    },
+    {
+      "path": "library/metamodules/coder/roles/coderunner_review.role",
+      "git_blob_sha": "99d2bb9d623bf15d7dbce27e690cfc1f3e3992ac"
+    },
+    {
+      "path": "library/metamodules/coder/roles/coderunner_role.role",
+      "git_blob_sha": "4f74ca824e756e870f3acd722b45491e2666d990"
+    },
+    {
+      "path": "library/metamodules/coder/roles/coderunner_routine.role",
+      "git_blob_sha": "2ccfb59ec1a1c0f3bb10f329371d0ff6e9f4ae54"
+    },
+    {
+      "path": "library/metamodules/coder/roles/coderunner_tool.role",
+      "git_blob_sha": "76b60a1c4459e85af89a9d5b7ce00419e683e295"
+    },
+    {
+      "path": "library/metamodules/coder/routines/coder.json",
+      "git_blob_sha": "b10ce3bdbca80a48ecded9097f7a0789d8bac86a"
+    },
+    {
+      "path": "library/metamodules/coder/routines/coderunner.json",
+      "git_blob_sha": "8a44bb159db709cb3d05a652dc8512e5340eb060"
     },
     {
       "path": "library/metamodules/coder/views/prompt.tmpl",
@@ -40,39 +88,55 @@
     },
     {
       "path": "library/metamodules/layout_editor/README.md",
-      "git_blob_sha": "ff0616221b0ae24e1e2c46392a2084759e6e7397"
+      "git_blob_sha": "90dc640c10dceefa32501777f2c2e193436a7a21"
     },
     {
       "path": "library/metamodules/layout_editor/install.json",
       "git_blob_sha": "066ac03e7776b4c3221f2ee92c1821f28db447bb"
     },
     {
+      "path": "library/metamodules/layout_editor/views/view.tmpl",
+      "git_blob_sha": "3db03145945760ff05de277edf5421d27d930573"
+    },
+    {
       "path": "library/metamodules/mcp_editor/README.md",
-      "git_blob_sha": "bb6d43bdbbb9d8de4b883202342dd6c156ba709d"
+      "git_blob_sha": "5a40b7532bca3680843be8c059f5c4d135716722"
     },
     {
       "path": "library/metamodules/mcp_editor/install.json",
       "git_blob_sha": "bf02866e451d69044f1d2181e2201cc77fa17b92"
     },
     {
+      "path": "library/metamodules/mcp_editor/views/view.tmpl",
+      "git_blob_sha": "407840f645896939e1267611dbeca345b270a6a9"
+    },
+    {
       "path": "library/metamodules/prompt_editor/README.md",
-      "git_blob_sha": "6d29f8d7d9dc5c617f40712ddfde919a3b36a71c"
+      "git_blob_sha": "da11b41d61dd1954f8407e1e989a475d583113b7"
     },
     {
       "path": "library/metamodules/prompt_editor/install.json",
       "git_blob_sha": "59c73af5b53a9825b503cddefd6ec02f15f585fc"
     },
     {
+      "path": "library/metamodules/prompt_editor/views/view.tmpl",
+      "git_blob_sha": "2a534ca17d147de850476b2bd82c51a0b6386be9"
+    },
+    {
       "path": "library/metamodules/routine_editor/README.md",
-      "git_blob_sha": "795b8111cb84aa6a34c90fcbc1083b156572e996"
+      "git_blob_sha": "af8d6da0144765ce42e64ca47a6d8328e3cfc58f"
     },
     {
       "path": "library/metamodules/routine_editor/install.json",
       "git_blob_sha": "45b135a54c243d7de2a03f33abba30200d6b5be5"
     },
     {
+      "path": "library/metamodules/routine_editor/views/view.tmpl",
+      "git_blob_sha": "a6a1a10d87d64e30c2cc46f3c562f7f024e7ffff"
+    },
+    {
       "path": "library/metamodules/studio/README.md",
-      "git_blob_sha": "d1a1514176c47f7ee6e8afe41ac10085d4b1f8ed"
+      "git_blob_sha": "9c26021208208ff9931f2ed7cfe40f7feb0ac59e"
     },
     {
       "path": "library/metamodules/studio/install.json",
@@ -87,24 +151,44 @@
       "git_blob_sha": "b4f07201d708d1dd676d7b8ba16d6e18bc7aea39"
     },
     {
+      "path": "library/metamodules/studio/views/expanded.tmpl",
+      "git_blob_sha": "10ed99afb1f63b96c06b60d7095bb9717f044a8d"
+    },
+    {
+      "path": "library/metamodules/studio/views/index.tmpl",
+      "git_blob_sha": "d43870dfa9975febbb96488512987b9ad6a90d29"
+    },
+    {
+      "path": "library/metamodules/studio/views/workbench.tmpl",
+      "git_blob_sha": "7e6970073c7447ac7278b552b73a2805d2057924"
+    },
+    {
       "path": "library/metamodules/studio/web/renderers/layout.js",
       "git_blob_sha": "d56bd4d702973f603ddbcae6b35f21233891b75e"
     },
     {
       "path": "library/metamodules/symbolic_memory/README.md",
-      "git_blob_sha": "aff3b8b1e1cc43774a177ba600976c1f2d9a89ee"
+      "git_blob_sha": "9d69ed0aef48ed1267b1e0084e95a4c3a62f93d5"
     },
     {
       "path": "library/metamodules/symbolic_memory/install.json",
       "git_blob_sha": "7b6950ad6e1d1334aeaca095f0d74035eb8a8eac"
     },
     {
+      "path": "library/metamodules/symbolic_memory/views/view.tmpl",
+      "git_blob_sha": "00fa8f53a09f797bfac55b2f608823334720a419"
+    },
+    {
       "path": "library/metamodules/tool_editor/README.md",
-      "git_blob_sha": "44d68c64454485cc54d8cca1bc3068c12d06adc8"
+      "git_blob_sha": "40a210c8b63de8fac1282470b1ba7291c227e84f"
     },
     {
       "path": "library/metamodules/tool_editor/install.json",
       "git_blob_sha": "31e58514068010a3dc675f2f0eb9c873acc787cd"
+    },
+    {
+      "path": "library/metamodules/tool_editor/views/view.tmpl",
+      "git_blob_sha": "ee2cd40f11e138219a1eada5df3bed67c64bf0c5"
     },
     {
       "path": "system/library/prompts/coder_prompt.json",

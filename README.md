@@ -1,36 +1,27 @@
 # AIGMos MetaModules backup
 
-One-way source-definition backup from AIGMos 1.9. AIGMos remains the SSOT.
-This repository is not a runtime dependency, package registry, or automatic restore mechanism.
+AIGMos remains the SSOT. This repository is a one-way source-definition backup, not a runtime dependency or an automatic installer.
 
-## Snapshot
-
-- Source: `Th3Hypn0tist/AIGMos-1.9`
-- Branch: `coderunner`
-- Exact source commit: `8ecc4e1448e02fc4e0e752ddf35be520d9aec0d4`
+- Source: `Th3Hypn0tist/AIGMos-1.9`, branch `coderunner`
+- Exact source commit: `c9534c147607fb7ddbede067984aafdcff63e3ab`
 - Date: 2026-12-25
 - Packages: `coder`, `layout_editor`, `mcp_editor`, `prompt_editor`, `routine_editor`, `studio`, `symbolic_memory`, `tool_editor`.
-- Source files: 43.
+- Source files: 64.
 
-Original paths are retained relative to the AIGMos checkout:
+Each MetaModule is a complete directory under `library/metamodules/`.
+Its install plan selects the definitions; `views/` is only one part of a package.
+Coder also contains its existing `routines/`, `prompts/` and `roles/`.
+Studio composes independently installed editor packages. Its existing site/web assets are retained.
+The v2 installer now selects views from the owning package, not the global System Library.
+The selected `system/library/` definitions in this backup are the matching provisioning/bootstrap
+copies required by the existing runtime and symbol-based Coder v1 installation; they do not
+replace the owning packages. Copy complete directories, not individual install plans.
+The manifest records exact source Git blob IDs. Only this README and manifest are backup metadata.
 
-- `library/metamodules/` — all current MetaModule packages, including Coder and composite Studio.
-- `system/library/views/` — the current selected Studio/editor originals, including the expanded workbench.
-- `system/library/routines/`, `prompts/`, `roles/` — Coder/CodeRunner definition sources.
-- `system/library/tools/README.md` — Tool definition library boundary.
+Existing local runtime capabilities remain prerequisites. The selected Coder v1 install still admits
+only its named routines; other definitions are not automatically admitted. No automatic import,
+execution, cross-project memory access or permissions are granted. Role/Bot/Chat authoring and
+protected WebEngine integration remain open; tests are owner-run and have not been executed here.
 
-`backup-manifest.json` records the source commit and exact source Git blob IDs of copied files.
-Only this README and the manifest are backup metadata.
-
-Studio's expanded local workbench includes Layout, Routine, Prompt, Tool, MCP and Symbolic Memory editors.
-Tool definitions use the existing Tool V1 `#T` contract; MCP discovery is explicitly local and does not
-grant model invocation authority; Symbolic Memory uses existing project-scoped STATE.
-Role/Bot/Chat editors and protected WebEngine integration remain open. Existing installations require
-explicit migration and selection of the additional library bindings. Runtime tests have not been run
-for this snapshot.
-
-## Boundary
-
-No runtime code, databases, STATE dumps, histories, credentials, machine configuration, repository
-evidence or third-party System Library bundles are included. A separate explicit owner restore/migration
-is required. No reverse sync and no automatic execution or installation.
+No runtime code, databases, STATE dumps, histories, credentials, machine configuration, third-party
+System Library bundles or automatic restore mechanism are included.
