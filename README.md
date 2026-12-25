@@ -3,10 +3,10 @@
 AIGMos remains the SSOT. This repository is a one-way source-definition backup, not a runtime dependency or an automatic installer.
 
 - Source: `Th3Hypn0tist/AIGMos-1.9`, branch `coderunner`
-- Exact source commit: `38b6e7a6cd3762c02cf3cd15fe60694515c8655d`
+- Exact source commit: `0baf8d6929c1a95b9e2cef5f31570272feec33c5`
 - Date: 2026-12-25
-- Packages: `coder`, `layout_editor`, `mcp_editor`, `prompt_editor`, `routine_editor`, `studio`, `symbolic_memory`, `tool_editor`.
-- Source files: 80.
+- Packages: `coder`, `jeeves_chat`, `layout_editor`, `mcp_editor`, `prompt_editor`, `routine_editor`, `studio`, `symbolic_memory`, `tool_editor`.
+- Source files: 86.
 
 Each MetaModule is a complete directory under `library/metamodules/`.
 Its install plan selects the definitions; `views/` is only one part of a package.
@@ -36,4 +36,8 @@ Coder includes the portable Jeeves role and chat routine sources. See [local set
 
 ## Local chat and named SITE targets
 
-The source now includes a persistent local chat launcher with Jeeves selected in the existing Chat Editor. Ordinary WebEngine can select named read-only SITE roots. Protected generic projector and package installation integration remain pending; see the source notes. Owner tests not run.
+The previous separate chat launcher has been retired. The normal instance now selects the Jeeves Chat MetaModule through a named WebEngine SITE. Ordinary WebEngine can select named read-only SITE roots. Protected generic projector and package installation integration remain pending; see the source notes. Owner tests not run.
+
+## Jeeves Chat MetaModule
+
+Complete `library/metamodules/jeeves_chat/` package, including the install plan, SITE template, exact selected role binding, portable role copy and native .cs candidate. Normal AIGMos BOOT uses the same Q service and WebEngine Expose; no separate chat process. See the [owner setup](development/coderunner/JEEVES.md). Owner tests remain pending.
