@@ -3,7 +3,7 @@
 AIGMos remains the SSOT. This repository is a one-way source-definition backup, not a runtime dependency or an automatic installer.
 
 - Source: `Th3Hypn0tist/AIGMos-1.9`, branch `coderunner`
-- Exact source commit: `86a712a8371699dbc47a3e7e1931dddeb8e4d203`
+- Exact source commit: `7ee1aa4a817d4d83b200020a0c0b4aa10197edb5`
 - Date: 2026-12-25
 - Packages: `coder`, `layout_editor`, `mcp_editor`, `prompt_editor`, `routine_editor`, `studio`, `symbolic_memory`, `tool_editor`.
 - Source files: 80.
@@ -32,4 +32,4 @@ Six installed editor packages now contain exact local authoring document selecti
 
 ## Jeeves offline role
 
-Coder includes the portable Jeeves role and chat routine sources. See [local setup](development/coderunner/JEEVES.md). The optional authenticated Coder development profile selects a separate chat alias and persistent history; local model weights and private history are deliberately not in this public backup. Normal Studio Q/Chat selection remains pending. Owner tests not run.
+Coder includes the portable Jeeves role and chat routine sources. See [local setup](development/coderunner/JEEVES.md). The optional authenticated Coder development profile selects Jeeves in the Chat Editor role selector, with a separate chat alias and persistent history; local model weights and private history are deliberately not in this public backup. Normal Studio Q/Chat selection remains pending. Owner tests not run.
