@@ -17,7 +17,10 @@ The first command is an explicit owner configuration operation, not a second
 runtime. It preserves unrelated existing configuration and history, selects
 the model digest from local Ollama, adds the #SITE SQLite binding if needed,
 and registers the stopped WebEngine instance `>jeeves_chat` in the same
-config/exposes.json catalog. It refuses to overwrite a differing selected
+config/exposes.json catalog. This explicit owner action also migrates a valid
+legacy single-static catalog to named instances, retaining its identity,
+effective endpoint and boot order (including implicit autostart). Invalid
+legacy configuration is rejected before publication. It refuses to overwrite a differing selected
 Q profile or Expose. Use --chat-context, --chat-max-tokens or --chat-port
 on the initial setup if necessary. Default loopback port 8886, context 8192.
 No external dependencies or model download.
@@ -43,9 +46,11 @@ The initially supported interactive SITE projector is `<chat alias="default">`,
 bound by the owning package's chat.json to the Jeeves role and exact input/history
 symbols. The same renderer projects the selected SITE; no app-specific HTML or
 arbitrary CS endpoint. The direct Q command is sufficient for the first turn.
-Event/runner tooling, generic Chat Editor/Role/Bot editor and tool/MCP binding
-are further work. The native routine candidate and portable role copy are in
-the package; the historical `#ROLES:system:jeeves.role` remains the current
+The native package routine `routines/chat.cs` is installed as `&jeeves_chat:chat`,
+with the event and runner `jeeves_chat:chat`. An explicit reinstall upgrades the
+old view-only package. The browser still uses direct Q; connecting its submit
+path to the runner, generic Chat Editor/Role/Bot editor and tool/MCP binding
+are further work. The portable role copy is in the package; the historical `#ROLES:system:jeeves.role` remains the current
 runtime address. No tool grants in this increment.
 
 Q-free normal BOOT still excludes Q. Explicit local Q uses a narrow local

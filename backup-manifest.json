@@ -4,7 +4,7 @@
   "source": {
     "repository": "Th3Hypn0tist/AIGMos-1.9",
     "branch": "coderunner",
-    "commit": "0baf8d6929c1a95b9e2cef5f31570272feec33c5"
+    "commit": "cd40eb75cdcbd8a0b79a83ab684fb8323d85809a"
   },
   "scope": {
     "packages": [
@@ -25,7 +25,7 @@
   "files": [
     {
       "path": "development/coderunner/JEEVES.md",
-      "git_blob_sha": "e55408dd24c41219d29237cd002778dd7267a677"
+      "git_blob_sha": "677cd2094d4b30b0724a5baecc61d68bd23e9dab"
     },
     {
       "path": "development/coderunner/WEB_FIRST_INCREMENT.md",
@@ -121,7 +121,7 @@
     },
     {
       "path": "library/metamodules/jeeves_chat/README.md",
-      "git_blob_sha": "6d0bb05f2626bc46340dfb5c2516ad160889f6dc"
+      "git_blob_sha": "e8f2ceb558cb7e32778ee7c8117cd35a3f45fea9"
     },
     {
       "path": "library/metamodules/jeeves_chat/chat.json",
@@ -129,7 +129,7 @@
     },
     {
       "path": "library/metamodules/jeeves_chat/install.json",
-      "git_blob_sha": "ca4aa2e046d5e0eaa039ecf60ebc0223ac9b9f0e"
+      "git_blob_sha": "b31b78638ebf5bf7dd0390e32c1a478f49c3b8e9"
     },
     {
       "path": "library/metamodules/jeeves_chat/roles/jeeves.role",
