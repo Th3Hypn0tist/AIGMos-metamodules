@@ -4,7 +4,7 @@
   "source": {
     "repository": "Th3Hypn0tist/AIGMos-1.9",
     "branch": "coderunner",
-    "commit": "7ee1aa4a817d4d83b200020a0c0b4aa10197edb5"
+    "commit": "38b6e7a6cd3762c02cf3cd15fe60694515c8655d"
   },
   "scope": {
     "packages": [
@@ -24,11 +24,11 @@
   "files": [
     {
       "path": "development/coderunner/JEEVES.md",
-      "git_blob_sha": "bcdf15ec940bb90813d052c9a30901ee7e6ba3ce"
+      "git_blob_sha": "5f523eb7512e37f52a0903bbd5dfaf865f165b4a"
     },
     {
       "path": "development/coderunner/WEB_FIRST_INCREMENT.md",
-      "git_blob_sha": "f2ea2fa747cf33c04fa8dedc64ff27d347fb6991"
+      "git_blob_sha": "64234faefca5d52eedd33d897131e6af49a287d0"
     },
     {
       "path": "library/metamodules/coder/README.md",
