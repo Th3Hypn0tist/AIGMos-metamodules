@@ -3,10 +3,10 @@
 AIGMos remains the SSOT. This repository is a one-way source-definition backup, not a runtime dependency or an automatic installer.
 
 - Source: `Th3Hypn0tist/AIGMos-1.9`, branch `coderunner`
-- Exact source commit: `c9534c147607fb7ddbede067984aafdcff63e3ab`
+- Exact source commit: `fd731502265048f79259aa58e48c6b78245e0954`
 - Date: 2026-12-25
 - Packages: `coder`, `layout_editor`, `mcp_editor`, `prompt_editor`, `routine_editor`, `studio`, `symbolic_memory`, `tool_editor`.
-- Source files: 64.
+- Source files: 74.
 
 Each MetaModule is a complete directory under `library/metamodules/`.
 Its install plan selects the definitions; `views/` is only one part of a package.
@@ -25,3 +25,7 @@ protected WebEngine integration remain open; tests are owner-run and have not be
 
 No runtime code, databases, STATE dumps, histories, credentials, machine configuration, third-party
 System Library bundles or automatic restore mechanism are included.
+
+## Web-first increment
+
+Six installed editor packages now contain exact local authoring document selections in web.json. The runtime changes live in AIGMos-1.9; see [owner setup and limitations](development/coderunner/WEB_FIRST_INCREMENT.md). Coder .cs source candidates are intentionally unadmitted until native cp/.cs migration. No runtime tests have been executed. The existing development/DECISIONS.md is backup-side owner decision documentation, not a copied source file.
