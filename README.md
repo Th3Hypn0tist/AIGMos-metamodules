@@ -3,7 +3,7 @@
 AIGMos remains the SSOT. This repository is a one-way source-definition backup, not a runtime dependency or an automatic installer.
 
 - Source: `Th3Hypn0tist/AIGMos-1.9`, branch `coderunner`
-- Exact source commit: `dbf81487d4bbb30dc1f4c68018fbfc90f7ceb50c`
+- Exact source commit: `76d33b002ee7bc8c063ddd4a1c1b85838b29e8f6`
 - Date: 2026-12-26
 - Packages: `alias_editor`, `coder`, `jeeves_chat`, `layout_editor`, `mcp_editor`, `prompt_editor`, `routine_editor`, `studio`, `symbolic_memory`, `tool_editor`.
 - Source files: 96.
@@ -65,3 +65,8 @@ owned authoring scopes and reusable SITE panel definitions. Studio and Jeeves
 share the JSON definition editor and existing CS validators. Manual MCP discovery
 is not model invocation. No runtime, private MCP definitions or grants are backed up.
 Owner validation is pending.
+
+
+## Shared chat workspace
+
+Jeeves uses the existing SITE-selected shared chat projector. Its source README documents the searchable installed-model picker, independent provider alias, and run settings. Runtime layout and styles remain in AIGMos-1.9; no private data or runtime code included. Owner browser and runtime validation pending.
