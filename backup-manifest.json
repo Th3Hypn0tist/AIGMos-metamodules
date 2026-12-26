@@ -4,7 +4,7 @@
   "source": {
     "repository": "Th3Hypn0tist/AIGMos-1.9",
     "branch": "coderunner",
-    "commit": "b11277e231fb6698ec16ad29ffd49380d640e915"
+    "commit": "dbf81487d4bbb30dc1f4c68018fbfc90f7ceb50c"
   },
   "scope": {
     "packages": [
@@ -30,7 +30,7 @@
     },
     {
       "path": "development/coderunner/JEEVES_NEXT_WORK_PACKAGE.md",
-      "git_blob_sha": "94f235689ed88a59da093914b78e365e4adee4f6"
+      "git_blob_sha": "d3bfdaf4b0ab0ce5c849bdd44be800e422788baa"
     },
     {
       "path": "development/coderunner/JEEVES.md",
@@ -142,7 +142,7 @@
     },
     {
       "path": "library/metamodules/jeeves_chat/chat.json",
-      "git_blob_sha": "129de55dbac41a9584d08c47f2af6bd15532029b"
+      "git_blob_sha": "90562ebd8e46767a0687fb520d5d9fe08db9e845"
     },
     {
       "path": "library/metamodules/jeeves_chat/install.json",
@@ -150,7 +150,7 @@
     },
     {
       "path": "library/metamodules/jeeves_chat/README.md",
-      "git_blob_sha": "de3c1836fa4f2b74ecb5665e36b5269ed1d28cf8"
+      "git_blob_sha": "4f617b244c75bfac57cd9f601a5569906caa187f"
     },
     {
       "path": "library/metamodules/jeeves_chat/roles/jeeves.role",
@@ -182,11 +182,15 @@
     },
     {
       "path": "library/metamodules/mcp_editor/install.json",
-      "git_blob_sha": "bf02866e451d69044f1d2181e2201cc77fa17b92"
+      "git_blob_sha": "a05e5bcceb308599fbceabf06e08e8e322e09de7"
     },
     {
       "path": "library/metamodules/mcp_editor/README.md",
-      "git_blob_sha": "5a40b7532bca3680843be8c059f5c4d135716722"
+      "git_blob_sha": "ca6cf41c9627efd421ad9540d8f247ca4b736477"
+    },
+    {
+      "path": "library/metamodules/mcp_editor/views/site.tmpl",
+      "git_blob_sha": "08b04109ccf430a0bafc0ac02b49379090885131"
     },
     {
       "path": "library/metamodules/mcp_editor/views/view.tmpl",
@@ -278,11 +282,15 @@
     },
     {
       "path": "library/metamodules/tool_editor/install.json",
-      "git_blob_sha": "31e58514068010a3dc675f2f0eb9c873acc787cd"
+      "git_blob_sha": "c4dbb0de65ce87d43b9870271ddc369fd507efdf"
     },
     {
       "path": "library/metamodules/tool_editor/README.md",
-      "git_blob_sha": "40a210c8b63de8fac1282470b1ba7291c227e84f"
+      "git_blob_sha": "3aa39a387c1e2fe837c28c27422f9dccd7a74ea7"
+    },
+    {
+      "path": "library/metamodules/tool_editor/views/site.tmpl",
+      "git_blob_sha": "28b213e703a7c45c4418c4305488a114ab5ad1d5"
     },
     {
       "path": "library/metamodules/tool_editor/views/view.tmpl",
@@ -361,6 +369,10 @@
       "git_blob_sha": "3db03145945760ff05de277edf5421d27d930573"
     },
     {
+      "path": "system/library/views/mcp_editor/site.tmpl",
+      "git_blob_sha": "08b04109ccf430a0bafc0ac02b49379090885131"
+    },
+    {
       "path": "system/library/views/mcp_editor/view.tmpl",
       "git_blob_sha": "407840f645896939e1267611dbeca345b270a6a9"
     },
@@ -387,6 +399,10 @@
     {
       "path": "system/library/views/symbolic_memory/view.tmpl",
       "git_blob_sha": "00fa8f53a09f797bfac55b2f608823334720a419"
+    },
+    {
+      "path": "system/library/views/tool_editor/site.tmpl",
+      "git_blob_sha": "28b213e703a7c45c4418c4305488a114ab5ad1d5"
     },
     {
       "path": "system/library/views/tool_editor/view.tmpl",

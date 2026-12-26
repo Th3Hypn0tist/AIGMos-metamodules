@@ -3,10 +3,10 @@
 AIGMos remains the SSOT. This repository is a one-way source-definition backup, not a runtime dependency or an automatic installer.
 
 - Source: `Th3Hypn0tist/AIGMos-1.9`, branch `coderunner`
-- Exact source commit: `b11277e231fb6698ec16ad29ffd49380d640e915`
+- Exact source commit: `dbf81487d4bbb30dc1f4c68018fbfc90f7ceb50c`
 - Date: 2026-12-26
 - Packages: `alias_editor`, `coder`, `jeeves_chat`, `layout_editor`, `mcp_editor`, `prompt_editor`, `routine_editor`, `studio`, `symbolic_memory`, `tool_editor`.
-- Source files: 92.
+- Source files: 96.
 
 Each MetaModule is a complete directory under `library/metamodules/`.
 Its install plan selects the definitions; `views/` is only one part of a package.
@@ -56,4 +56,12 @@ The complete alias_editor package defines a reusable provider alias panel. Jeeve
 uses the same WebEngine projector for alias inventory and chat-specific provider/model
 selection. Endpoint definitions remain offline owner operations within config/q.json;
 there is no duplicate provider registry, private endpoint backup or runtime dependency.
+Owner validation is pending.
+
+## Tool and MCP authoring increment
+
+The complete tool_editor, mcp_editor and Jeeves packages now include their
+owned authoring scopes and reusable SITE panel definitions. Studio and Jeeves
+share the JSON definition editor and existing CS validators. Manual MCP discovery
+is not model invocation. No runtime, private MCP definitions or grants are backed up.
 Owner validation is pending.
