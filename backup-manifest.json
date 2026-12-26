@@ -4,7 +4,7 @@
   "source": {
     "repository": "Th3Hypn0tist/AIGMos-1.9",
     "branch": "coderunner",
-    "commit": "75d19f72cdab5e91aae1669c3f38363fc8203aa2"
+    "commit": "5f8a5b234e560597b916372f4aa7a9e18f9fab1a"
   },
   "scope": {
     "packages": [
@@ -33,7 +33,7 @@
     },
     {
       "path": "development/coderunner/JEEVES_NEXT_WORK_PACKAGE.md",
-      "git_blob_sha": "2aabd27a80ea18a57e072b421029799caa80ce3f"
+      "git_blob_sha": "694a76098ac2c24b5b80fc5a7e5ead805ba7cea9"
     },
     {
       "path": "development/coderunner/WEB_FIRST_INCREMENT.md",
@@ -129,11 +129,11 @@
     },
     {
       "path": "library/metamodules/jeeves_chat/README.md",
-      "git_blob_sha": "48949434a6c904933cdf2299ade389e7e24413bf"
+      "git_blob_sha": "694727b8ede9b5d6049dfcaa519357f2bf1f215e"
     },
     {
       "path": "library/metamodules/jeeves_chat/chat.json",
-      "git_blob_sha": "3991eb12ce39294358d3f2f7a360863915dcadeb"
+      "git_blob_sha": "129de55dbac41a9584d08c47f2af6bd15532029b"
     },
     {
       "path": "library/metamodules/jeeves_chat/install.json",

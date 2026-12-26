@@ -3,10 +3,10 @@
 AIGMos remains the SSOT. This repository is a one-way source-definition backup, not a runtime dependency or an automatic installer.
 
 - Source: `Th3Hypn0tist/AIGMos-1.9`, branch `coderunner`
-- Exact source commit: `0baf8d6929c1a95b9e2cef5f31570272feec33c5`
-- Date: 2026-12-25
+- Exact source commit: `5f8a5b234e560597b916372f4aa7a9e18f9fab1a`
+- Date: 2026-12-26
 - Packages: `coder`, `jeeves_chat`, `layout_editor`, `mcp_editor`, `prompt_editor`, `routine_editor`, `studio`, `symbolic_memory`, `tool_editor`.
-- Source files: 86.
+- Source files: 89.
 
 Each MetaModule is a complete directory under `library/metamodules/`.
 Its install plan selects the definitions; `views/` is only one part of a package.
@@ -41,3 +41,11 @@ The previous separate chat launcher has been retired. The normal instance now se
 ## Jeeves Chat MetaModule
 
 Complete `library/metamodules/jeeves_chat/` package, including the install plan, SITE template, exact selected role binding, portable role copy and native .cs candidate. Normal AIGMos BOOT uses the same Q service and WebEngine Expose; no separate chat process. See the [owner setup](development/coderunner/JEEVES.md). Owner tests remain pending.
+
+## Live chat model selection
+
+Jeeves package model selection is independently scoped to its STATE, with the
+existing Q owner profile retained as boot fallback. The shared WebEngine uses
+the installed local provider inventory and applies a model change without
+restart or history reset. Source implementation and owner-run regressions are
+in AIGMos-1.9; no runtime or private selected models/history is backed up.
