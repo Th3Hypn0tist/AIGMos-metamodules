@@ -1,0 +1,174 @@
+{
+  "kind": "AIGMOS_METAMODULE_SOURCE_BACKUP_INCREMENT",
+  "version": 1,
+  "source": {
+    "repository": "Th3Hypn0tist/AIGMos-1.9",
+    "branch": "coderunner",
+    "commit": "fca0d8b030ced49402710d1a59890039083c3711"
+  },
+  "packages": [
+    "coder",
+    "jeeves_chat",
+    "chat_settings"
+  ],
+  "scope": "complete tracked directories for these packages only; previous backup manifest is historical",
+  "runtime_dependency": false,
+  "files": [
+    {
+      "path": "library/metamodules/chat_settings/README.md",
+      "git_blob_sha": "0f9428b766534f14d0c996ae9097296222728bf4"
+    },
+    {
+      "path": "library/metamodules/chat_settings/install.json",
+      "git_blob_sha": "e1f043eb0b7da9911aa1cc83afbd155aa986ca44"
+    },
+    {
+      "path": "library/metamodules/chat_settings/views/view.tmpl",
+      "git_blob_sha": "ef2bd47198fc64f60600775542d03cb95f9e7e9a"
+    },
+    {
+      "path": "library/metamodules/coder/README.md",
+      "git_blob_sha": "a3d1f47bc6445a1df712d93d7dd5afe771be5025"
+    },
+    {
+      "path": "library/metamodules/coder/bot.example.json",
+      "git_blob_sha": "c60167e876f989c08ceb38c5435e2aa56d2eb203"
+    },
+    {
+      "path": "library/metamodules/coder/composition-draft.json",
+      "git_blob_sha": "1828aef5285c6cdfa9941fbc01c09f9175f50bdd"
+    },
+    {
+      "path": "library/metamodules/coder/install.json",
+      "git_blob_sha": "b422f5cfc1de6be2596ccf3db08e735870cc2f52"
+    },
+    {
+      "path": "library/metamodules/coder/prompts/coder_prompt.json",
+      "git_blob_sha": "5b79386e45ec1ddc512bb6c8a97a965aaaa4be18"
+    },
+    {
+      "path": "library/metamodules/coder/prompts/coder_routine.json",
+      "git_blob_sha": "1f3dd8ec578d26e6f7f9e22bdb64ee902faa8f40"
+    },
+    {
+      "path": "library/metamodules/coder/roles/coderunner_architect.role",
+      "git_blob_sha": "a60c18d706aacaeee3a9bb1878c0440c9b7737e9"
+    },
+    {
+      "path": "library/metamodules/coder/roles/coderunner_editor.role",
+      "git_blob_sha": "9573a6d58efbe90a0d79ccae069467c2de3e1e78"
+    },
+    {
+      "path": "library/metamodules/coder/roles/coderunner_implementation.role",
+      "git_blob_sha": "00affd4a108491b68a4a0d2ae99809ded7ad2eef"
+    },
+    {
+      "path": "library/metamodules/coder/roles/coderunner_plan.role",
+      "git_blob_sha": "a7c258b0d89be2c295c76b027d10e479e3db0f3d"
+    },
+    {
+      "path": "library/metamodules/coder/roles/coderunner_review.role",
+      "git_blob_sha": "99d2bb9d623bf15d7dbce27e690cfc1f3e3992ac"
+    },
+    {
+      "path": "library/metamodules/coder/roles/coderunner_role.role",
+      "git_blob_sha": "4f74ca824e756e870f3acd722b45491e2666d990"
+    },
+    {
+      "path": "library/metamodules/coder/roles/coderunner_routine.role",
+      "git_blob_sha": "2ccfb59ec1a1c0f3bb10f329371d0ff6e9f4ae54"
+    },
+    {
+      "path": "library/metamodules/coder/roles/coderunner_tool.role",
+      "git_blob_sha": "76b60a1c4459e85af89a9d5b7ce00419e683e295"
+    },
+    {
+      "path": "library/metamodules/coder/roles/jeeves.role",
+      "git_blob_sha": "52291a79c3b91020e98b976380e035e9861350b1"
+    },
+    {
+      "path": "library/metamodules/coder/routines/coder.json",
+      "git_blob_sha": "b10ce3bdbca80a48ecded9097f7a0789d8bac86a"
+    },
+    {
+      "path": "library/metamodules/coder/routines/coderunner.json",
+      "git_blob_sha": "8a44bb159db709cb3d05a652dc8512e5340eb060"
+    },
+    {
+      "path": "library/metamodules/coder/routines/jeeves.chat.cs",
+      "git_blob_sha": "09bc783df76f7f3b5d3153da6ebed94c5f42d9a9"
+    },
+    {
+      "path": "library/metamodules/coder/routines/jeeves.json",
+      "git_blob_sha": "de27b9f4167312d45026a2a72da92ca8c36f120a"
+    },
+    {
+      "path": "library/metamodules/coder/routines/prompt.save.cs",
+      "git_blob_sha": "6843eb7762dfbb4fc1d621f5bf68f53133d754b0"
+    },
+    {
+      "path": "library/metamodules/coder/routines/routine.save.cs",
+      "git_blob_sha": "72b232f5d4c964abe1c2ec7dc914bb2276c4db50"
+    },
+    {
+      "path": "library/metamodules/coder/views/prompt.tmpl",
+      "git_blob_sha": "1086cf41d766846230d02f1a0d05af60235cbec4"
+    },
+    {
+      "path": "library/metamodules/coder/views/routine.tmpl",
+      "git_blob_sha": "1bb38775f4205ffd2ff5d98787cea2b44acee8d8"
+    },
+    {
+      "path": "library/metamodules/jeeves_chat/README.md",
+      "git_blob_sha": "2ce2798e1d6a271031b88267751c39c3eda90951"
+    },
+    {
+      "path": "library/metamodules/jeeves_chat/chat.json",
+      "git_blob_sha": "a343d6371dc9646a0075d413cc52f4599a22306b"
+    },
+    {
+      "path": "library/metamodules/jeeves_chat/install.json",
+      "git_blob_sha": "7c70dd2351c539e27f1d0f02f66915c192a6f616"
+    },
+    {
+      "path": "library/metamodules/jeeves_chat/roles/jeeves.role",
+      "git_blob_sha": "52291a79c3b91020e98b976380e035e9861350b1"
+    },
+    {
+      "path": "library/metamodules/jeeves_chat/routines/chat.cs",
+      "git_blob_sha": "ad31782faf7db00128481f715fb58f4035eecb07"
+    },
+    {
+      "path": "library/metamodules/jeeves_chat/views/index.tmpl",
+      "git_blob_sha": "07dc08763560e010ec6b8c0fe494ad59176b69d7"
+    },
+    {
+      "path": "library/metamodules/jeeves_chat/views/mcp_editor.tmpl",
+      "git_blob_sha": "c9752cc453e043c3291f7ae391db5ad0353df014"
+    },
+    {
+      "path": "library/metamodules/jeeves_chat/views/memory.tmpl",
+      "git_blob_sha": "423dfc420e44bba1d88892dbaa1bd743708635c0"
+    },
+    {
+      "path": "library/metamodules/jeeves_chat/views/prompt_editor.tmpl",
+      "git_blob_sha": "c9b45ec8492d4ab8d93df5c9fa44708ab28b435b"
+    },
+    {
+      "path": "library/metamodules/jeeves_chat/views/provider_alias.tmpl",
+      "git_blob_sha": "364a34415973f8dfdbeb1ade8670238f01e4e1c3"
+    },
+    {
+      "path": "library/metamodules/jeeves_chat/views/routine_editor.tmpl",
+      "git_blob_sha": "97e4c94f9907e9b8e2c0196c4ace659988a32fba"
+    },
+    {
+      "path": "library/metamodules/jeeves_chat/views/settings.tmpl",
+      "git_blob_sha": "ef2bd47198fc64f60600775542d03cb95f9e7e9a"
+    },
+    {
+      "path": "library/metamodules/jeeves_chat/views/tool_editor.tmpl",
+      "git_blob_sha": "907ee1a85a3c11a200f0ca12780c1734278952b9"
+    }
+  ]
+}
