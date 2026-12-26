@@ -3,10 +3,10 @@
 AIGMos remains the SSOT. This repository is a one-way source-definition backup, not a runtime dependency or an automatic installer.
 
 - Source: `Th3Hypn0tist/AIGMos-1.9`, branch `coderunner`
-- Exact source commit: `5f8a5b234e560597b916372f4aa7a9e18f9fab1a`
+- Exact source commit: `b11277e231fb6698ec16ad29ffd49380d640e915`
 - Date: 2026-12-26
-- Packages: `coder`, `jeeves_chat`, `layout_editor`, `mcp_editor`, `prompt_editor`, `routine_editor`, `studio`, `symbolic_memory`, `tool_editor`.
-- Source files: 89.
+- Packages: `alias_editor`, `coder`, `jeeves_chat`, `layout_editor`, `mcp_editor`, `prompt_editor`, `routine_editor`, `studio`, `symbolic_memory`, `tool_editor`.
+- Source files: 92.
 
 Each MetaModule is a complete directory under `library/metamodules/`.
 Its install plan selects the definitions; `views/` is only one part of a package.
@@ -49,3 +49,11 @@ existing Q owner profile retained as boot fallback. The shared WebEngine uses
 the installed local provider inventory and applies a model change without
 restart or history reset. Source implementation and owner-run regressions are
 in AIGMos-1.9; no runtime or private selected models/history is backed up.
+
+## Provider Alias Editor increment
+
+The complete alias_editor package defines a reusable provider alias panel. Jeeves
+uses the same WebEngine projector for alias inventory and chat-specific provider/model
+selection. Endpoint definitions remain offline owner operations within config/q.json;
+there is no duplicate provider registry, private endpoint backup or runtime dependency.
+Owner validation is pending.
