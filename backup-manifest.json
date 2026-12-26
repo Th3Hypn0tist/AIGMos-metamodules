@@ -4,7 +4,7 @@
   "source": {
     "repository": "Th3Hypn0tist/AIGMos-1.9",
     "branch": "coderunner",
-    "commit": "76d33b002ee7bc8c063ddd4a1c1b85838b29e8f6"
+    "commit": "2689fe890a53ef29c6117dd63de9d7e9d58261bb"
   },
   "scope": {
     "packages": [
@@ -150,7 +150,7 @@
     },
     {
       "path": "library/metamodules/jeeves_chat/README.md",
-      "git_blob_sha": "e12532379da1f75fe4a85d4075dfcdb987914bcb"
+      "git_blob_sha": "ee471c297e55cf4844c06ec43693805beb4156ca"
     },
     {
       "path": "library/metamodules/jeeves_chat/roles/jeeves.role",

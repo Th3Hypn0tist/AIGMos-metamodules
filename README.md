@@ -3,7 +3,7 @@
 AIGMos remains the SSOT. This repository is a one-way source-definition backup, not a runtime dependency or an automatic installer.
 
 - Source: `Th3Hypn0tist/AIGMos-1.9`, branch `coderunner`
-- Exact source commit: `76d33b002ee7bc8c063ddd4a1c1b85838b29e8f6`
+- Exact source commit: `2689fe890a53ef29c6117dd63de9d7e9d58261bb`
 - Date: 2026-12-26
 - Packages: `alias_editor`, `coder`, `jeeves_chat`, `layout_editor`, `mcp_editor`, `prompt_editor`, `routine_editor`, `studio`, `symbolic_memory`, `tool_editor`.
 - Source files: 96.
