@@ -11,6 +11,7 @@
       "alias_editor",
       "chat_editor",
       "coder",
+      "expose",
       "jeeves_chat",
       "layout_editor",
       "mcp_editor",
@@ -168,6 +169,36 @@
     {
       "path": "library/metamodules/coder/views/routine.tmpl",
       "git_blob_sha": "1bb38775f4205ffd2ff5d98787cea2b44acee8d8"
+    },
+    {
+      "path": "library/metamodules/expose/expressions/status.cs",
+      "git_blob_sha": "cb8f2da436e903ad94cef0c685927cc0dfc5013c",
+      "source_commit": "a38bb18a7c1d6ffa323795cdcdfd4664c61ddb92"
+    },
+    {
+      "path": "library/metamodules/expose/install.json",
+      "git_blob_sha": "9088d2d5afb9c67f90b0501e4dd9a6b554ec2125",
+      "source_commit": "a38bb18a7c1d6ffa323795cdcdfd4664c61ddb92"
+    },
+    {
+      "path": "library/metamodules/expose/README.md",
+      "git_blob_sha": "bd407c74c04cad02e1e59219962bce0e2a7c0cfb",
+      "source_commit": "a38bb18a7c1d6ffa323795cdcdfd4664c61ddb92"
+    },
+    {
+      "path": "library/metamodules/expose/routines/start.cs",
+      "git_blob_sha": "85b452acb5646885f719369ddb9f33ca168b8444",
+      "source_commit": "a38bb18a7c1d6ffa323795cdcdfd4664c61ddb92"
+    },
+    {
+      "path": "library/metamodules/expose/routines/stop.cs",
+      "git_blob_sha": "42937f4884a93ce2ccbe69d9bac66a8709af1101",
+      "source_commit": "a38bb18a7c1d6ffa323795cdcdfd4664c61ddb92"
+    },
+    {
+      "path": "library/metamodules/expose/views/index.tmpl",
+      "git_blob_sha": "7e08c12903d023355fbe0e6dab8163bf14755eb4",
+      "source_commit": "a38bb18a7c1d6ffa323795cdcdfd4664c61ddb92"
     },
     {
       "path": "library/metamodules/jeeves_chat/chat.json",
@@ -517,6 +548,17 @@
       },
       "packages": [
         "jeeves_chat"
+      ],
+      "selection": "complete package directory; source Git blob identifiers verified against destination"
+    },
+    {
+      "source": {
+        "repository": "Th3Hypn0tist/AIGMos-1.9",
+        "branch": "coderunner",
+        "commit": "a38bb18a7c1d6ffa323795cdcdfd4664c61ddb92"
+      },
+      "packages": [
+        "expose"
       ],
       "selection": "complete package directory; source Git blob identifiers verified against destination"
     }
