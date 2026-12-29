@@ -1,0 +1,32 @@
+{
+  "kind": "AIGMOS_METAMODULE_SOURCE_BACKUP_INCREMENT",
+  "version": 1,
+  "source": {
+    "repository": "Th3Hypn0tist/AIGMos-1.9",
+    "branch": "coderunner",
+    "commit": "bb3519c4f0b567212aaf92464be98f7148256402"
+  },
+  "packages": [
+    "symbol_editor"
+  ],
+  "scope": "Complete tracked directory of the standalone Symbol Editor package.",
+  "runtime_dependency": false,
+  "files": [
+    {
+      "path": "library/metamodules/symbol_editor/install.json",
+      "git_blob_sha": "b6ddc7ca514858a3cc0da81393e5cba9e1735a97"
+    },
+    {
+      "path": "library/metamodules/symbol_editor/views/index.tmpl",
+      "git_blob_sha": "937734e4c0ed85ced43de9ffdc14ca4729098966"
+    },
+    {
+      "path": "library/metamodules/symbol_editor/views/flat.tmpl",
+      "git_blob_sha": "b13adf37ecaa43d63d97a844f805c47f974392ec"
+    },
+    {
+      "path": "library/metamodules/symbol_editor/views/arrays.tmpl",
+      "git_blob_sha": "1745ccbd981d02b17cae41aeee5c21ef97767518"
+    }
+  ]
+}
