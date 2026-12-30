@@ -594,6 +594,43 @@
           "git_blob_sha": "e023c084f8033a4bc50e98ff20725583f50a3040"
         }
       ]
+    },
+    {
+      "source": {
+        "repository": "Th3Hypn0tist/AIGMos-1.9",
+        "branch": "coderunner",
+        "commit": "43533e7799572ae98b66c7d208c6cd5f3d5350d6"
+      },
+      "packages": [
+        "routine_editor"
+      ],
+      "selection": "complete package directory; source Git blob identifiers verified against destination",
+      "files": [
+        {
+          "path": "library/metamodules/routine_editor/README.md",
+          "git_blob_sha": "965c743cc3f764d7fcb239829aebd18fd50ed481"
+        },
+        {
+          "path": "library/metamodules/routine_editor/install.json",
+          "git_blob_sha": "dab167346cec261ae254f3bc3c6b78bc42706441"
+        },
+        {
+          "path": "library/metamodules/routine_editor/views/index.tmpl",
+          "git_blob_sha": "6a5b1297f60b8615a61a86711f664e5806c66bec"
+        },
+        {
+          "path": "library/metamodules/routine_editor/views/library.tmpl",
+          "git_blob_sha": "7400d76890c3d5b2dea426b44d91652bdc66263d"
+        },
+        {
+          "path": "library/metamodules/routine_editor/views/view.tmpl",
+          "git_blob_sha": "a6a1a10d87d64e30c2cc46f3c562f7f024e7ffff"
+        },
+        {
+          "path": "library/metamodules/routine_editor/web.json",
+          "git_blob_sha": "baa5e1600b74a5ee552d69ab435664de532fa90c"
+        }
+      ]
     }
   ]
 }
